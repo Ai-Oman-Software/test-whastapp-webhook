@@ -65,7 +65,7 @@ function detectLanguage(text) {
  * @param {string} messageText - The message text to send
  */
 async function sendWhatsAppMessage(recipientPhone, messageText) {
-  const url = `https://graph.facebook.com/${process.env.WHATSAPP_API_VERSION}/messages`;
+  const url = `https://graph.facebook.com/${process.env.WHATSAPP_API_VERSION}/${phoneNumberId}/messages`;
 
   try {
     const response = await axios.post(
